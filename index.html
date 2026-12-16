@@ -12,11 +12,39 @@
       color: #000000;
       margin: 20px;
     }
+    /* --- NUEVO: Contenedor superior para alinear título y banner --- */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 15px;
+      margin-bottom: 15px;
+      flex-wrap: wrap; /* Permite que el banner baje en celulares */
+      gap: 15px;
+    }
     h1 {
       font-size: 1.5em;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 5px;
+      margin: 0; /* Quitamos margen extra para que alinee bien */
     }
+    /* --- NUEVO: Estilos del espacio del banner --- */
+    .banner-superior {
+      width: 400px;
+      height: 150px;
+      max-width: 100%; /* Evita que se desborde en pantallas pequeñas */
+      background-color: #f4f4f4; /* Color de fondo de prueba */
+      border: 1px dashed #999;   /* Borde de guía (bórralo cuando pongas tu imagen) */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .banner-superior img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Ajusta tu imagen sin deformarla */
+    }
+    /* ----------------------------------------------------------- */
     table {
       width: 100%;
       border-collapse: collapse;
@@ -59,6 +87,14 @@
 
   <header>
     <h1>Bienvenidos a Turboreggaeton</h1>
+    
+    <!-- AQUÍ VA TU BANNER (500x200) -->
+    <div class="banner-superior">
+      <!-- Reemplaza "tu-banner.jpg" por el nombre de tu archivo de imagen -->
+      <a href="1797354898895.jpg">
+        <img src="1797354898895.jpg" alt="Banner Publicitario 500x200">
+      </a>
+    </div>
   </header>
 
   <table>
@@ -70,11 +106,20 @@
     </thead>
     <tbody>
       <tr>
-      <tr><td><a href="index2.html">Lista de CDs  / OLD SCHOOL 1990 - 2000</a></td> </tr>
-      <tr><td><a href="index3.html">Lista de CDs / 2000 - 2010</a></td> </tr>
-      <tr><td><a href="index4.html">Lista de CDs / 2010 - 2020</a></td> </tr>
-      <tr><td><a href="index5.html">Lista de CDs / 2020 - 2026</a></td> </tr>
-      <td class="size">-</td>
+        <td><a href="index2.html">Lista de CDs  / OLD SCHOOL 1990 - 2000</a></td>
+        <td class="size">-</td>
+      </tr>
+      <tr>
+        <td><a href="index3.html">Lista de CDs / 2000 - 2010</a></td>
+        <td class="size">-</td>
+      </tr>
+      <tr>
+        <td><a href="index4.html">Lista de CDs / 2010 - 2020</a></td>
+        <td class="size">-</td>
+      </tr>
+      <tr>
+        <td><a href="index5.html">Lista de CDs / 2020 - 2026</a></td>
+        <td class="size">-</td>
       </tr>
       <tr>
         <td>📁 <a href="https://mega.nz/folder/J3JyBRrJ#HqQNIAMVOgULsUc6vA_vTw">Alexy y Fido - Perreologia</a></td>
@@ -88,19 +133,19 @@
         <td>📁 <a href="https://mega.nz/folder/Vy5UFYyT#j6_lwviwC1DTRwp3JF_xVA">Baby Ranks - Mi Flow</a></td>
         <td class="size">-</td>
       </tr>
-     <tr>
+      <tr>
         <td>📁 <a href="https://mega.nz/folder/cmJ2QQzZ#hZYIKjef8HKsTWmPOunH7A">Arcangel - Metalicos Old 18+</a></td>
         <td class="size">-</td>
       </tr>
-       <tr>
+      <tr>
         <td>📁 <a href="https://mega.nz/folder/pqwTSKBS#eOha5pllyrf-Zz8yTaLYiA">Baby Rasta y Gringo-The Comeback</a></td>
         <td class="size">-</td>
       </tr>
-        <tr>
+      <tr>
         <td>📁 <a href="https://mega.nz/folder/B7BUEKSS#kqRN7UxZzkRud0tgpViqAw">Alex Corolla - Presenta</a></td>
         <td class="size">-</td>
       </tr>
-     <tr>
+      <tr>
         <td>📁 <a href="https://mega.nz/folder/p3xmRYRD#nH100CH3_mMXqXlKLjQVeA">Alexis y Fido - Down to Earth</a></td>
         <td class="size">-</td>
       </tr>
@@ -108,7 +153,7 @@
   </table>
 
   <hr>
-  <address>&#169; 2026 Turboreggaeton es una idea original de Alfa77 / Hecho en Venezuela / sallyxiitha@gmail.com / WhatsApp +58</address>
-<center><img src="venezuela_flag_flags_18057.png" ></center>
+  <address>© 2026 Turboreggaeton es una idea original de Alfa77 / Hecho en Venezuela / sallyxiitha@gmail.com / WhatsApp +58</address>
+  <center><img src="venezuela_flag_flags_18057.png"></center>
 </body>
 </html>
